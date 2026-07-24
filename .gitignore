@@ -1,0 +1,43 @@
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+
+# The full dataset remains local. A few representative files are force-added.
+Dataset/**
+
+# Generated data, models, logs, results, and figures
+figures/
+gen_graph_data/
+gen_image_data/
+gen_image_results/
+graph_data/
+graph_data_apr/
+graph_data_lstm/
+models/
+models_apr/
+models_lstm/
+outputs_csv/
+outputs_csv_final/
+best_conf.txt
+code/new_dataset/
+code/kfold_grid_search_*/
+*.tfevents.*
+
+# Binary training artifacts
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+
+# Separately cloned third-party project
+code/taming-transformers/
